@@ -6,9 +6,9 @@ for the **LiteClinic software family**.
 This repository provides user guides, help resources,
 screenshots, and release notes for LiteClinic applications.
 
-## 🩺 LiteClinic Free
+## 🩺 LiteClinic
 
-**LiteClinic Free** is a free, open-source healthcare notification
+**LiteClinic** is a free, open-source healthcare notification
 service designed to improve communication between doctors
 and patients.
 
