@@ -22,7 +22,7 @@ and patients.
 
 ### 📥 Download
 
-Download directly from the [Microsoft Store](https://apps.microsoft.com/detail/9ns9gsm55rlj?hl=en-US&gl=US).
+[![Get it from Microsoft Store](https://img.shields.io/badge/Get%20it-Microsoft%20Store-blue)](https://apps.microsoft.com/detail/9ns9gsm55rlj?hl=en-US&gl=US)
 
 ### 💻 Source Code
 
